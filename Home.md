@@ -1,0 +1,1 @@
+this is my Wiki of basic howtos, things I have done and failures I have learned from (hardware modding).  the plan is to pass on my knowledge to others. hopefully this will be useful.
